@@ -1,24 +1,19 @@
-with open("project.txt","w") as file:
+# Student Record System
 
-    for i in range(3):
-        name = input("Enter Name:")
-        age = int(input("Enter Age:"))
-        city = input("Enter City:")
-        print("\n")
-    
-        file.write("\nName:" + name)
-        file.write("\nAge:" + str(age))
-        file.write("\nCity:" + city)
-        file.write("\n\n")
-    
+A simple Python project that allows users to:
 
-    
-with open("project.txt","r") as file:
-    read = file.read()
+* Add student details (Name, Age, City)
+* Save records to a text file
+* Read and display stored records
+* Search for a student by name
 
-search_name = input("Enter Student Name to Search:")
-if search_name in read:
-    print(search_name,"is found in the data !!")
-else:
-    print("No Results !!")
-    
+## Concepts Used
+
+* Python Basics
+* Loops
+* Dictionaries
+* File Handling
+* String Operations
+* Conditional Statements
+
+This project was built as part of my Python learning journey to strengthen my understanding of file handling and data management.
